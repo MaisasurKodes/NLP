@@ -1,0 +1,44 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Linux temporary files
+*~
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Model outputs and large generated files
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.pth
+*.pt
+
+# Temporary files
+*.log
+*.tmp
+
+#Imagesfiles
+*.img 
+*.jpg
+*.png
+*.jpeg
